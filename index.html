@@ -24,6 +24,15 @@
   main{width:min(1180px,99%);height:100dvh;padding:4px 5px;display:flex;flex-direction:column}
   .top{min-height:42px;height:42px;flex:0 0 42px}.brand{font-size:clamp(19px,3.4vw,29px);line-height:1}.pill{padding:6px 11px;font-size:12px}
   .card{margin-top:3px;padding:7px 9px;border-width:4px;border-radius:22px;box-shadow:0 5px 0 #344d9b;overflow:hidden}
+  #login.card{height:calc(100dvh - 50px);display:grid;grid-template-columns:minmax(180px,.72fr) minmax(330px,1.28fr);grid-template-rows:auto auto minmax(0,1fr) 23px;column-gap:24px;row-gap:2px;align-items:center;padding:12px 30px}
+  #login .hero-car{grid-column:1;grid-row:1/5;font-size:clamp(85px,24vh,142px);line-height:1;filter:drop-shadow(0 9px 0 #bed7ff);margin:0}
+  #login h1{grid-column:2;grid-row:1;font-size:clamp(23px,4.5vh,32px);line-height:1.05;margin:0 0 2px;text-align:left}
+  #login>p.muted{grid-column:2;grid-row:2;font-size:clamp(13px,2.5vh,17px);line-height:1.15;margin:0 0 3px;text-align:left}
+  #login form{grid-column:2;grid-row:3;align-self:start;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding-top:4px}
+  #login input{min-width:0;height:46px;padding:8px 12px;margin:0;border-width:3px;border-radius:14px;font-size:15px}
+  #login form .primary{height:46px;padding:7px 16px;border-radius:14px;white-space:nowrap;font-size:14px;box-shadow:0 5px 0 #d97a1c}
+  #loginError{grid-column:2;grid-row:4;height:23px;line-height:23px;margin:0;font-size:13px;text-align:left}
+  #done.card{height:calc(100dvh - 50px);display:grid;place-content:center;gap:5px;padding:10px}#done .trophy{font-size:68px;line-height:1}#done h2{font-size:23px;margin:0}#done p{font-size:14px;margin:0 0 5px}#done .primary{padding:9px 15px}
   #game.card{height:calc(100dvh - 50px);display:grid;grid-template-columns:minmax(0,1.72fr) minmax(245px,.78fr);grid-template-rows:34px 10px minmax(0,1fr) 28px 42px;column-gap:13px;row-gap:5px}
   #game .meta{grid-column:1/-1;grid-row:1;padding:5px 12px;font-size:13px;border-radius:12px}
   #game .track{grid-column:1/-1;grid-row:2;height:10px;margin:0}
